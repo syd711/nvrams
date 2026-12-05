@@ -113,10 +113,12 @@ frontier
 fh_905h
 futurspa
 gs_la3
+got_137h
 thegames
 genesis
 genie
 gw_l5
+gbust_117h
 gi_l9
 gladiatr
 godzilla
@@ -160,6 +162,7 @@ jupk_600
 kiko_a10
 kosteel
 kissc
+kiss15_141h
 krull
 lzbal_l2
 lsrcu_l2
@@ -202,6 +205,7 @@ ngndshkb
 nf_23x
 ngg_13
 opthund
+pabst_101
 panther7
 paragon
 pz_f4
@@ -337,6 +341,7 @@ waterwld
 wof_500
 whirl_l3
 ww_lh6
+wnbjm_155
 wildfyre
 wipeout
 wcsoccer

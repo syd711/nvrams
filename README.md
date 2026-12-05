@@ -805,6 +805,7 @@ List of available and missing nvrams:
 | Game Show (LG-6 German) | gs_lg6.nv |  |  |
 | Game Show (LU-3 Europe) | gs_lu3.nv |  |  |
 | Game Show (LU-4 Europe) | gs_lu4.nv |  |  |
+| Game of Thrones | got_137h.nv | YES | Buffdriver |
 | Games, The (NSM) | gamesnsm.nv |  |  |
 | Games, The (rev. 1) | thegamsb.nv |  |  |
 | Games, The (rev. 2 MOD) | thegamsc.nv |  |  |
@@ -832,6 +833,7 @@ List of available and missing nvrams:
 | Getaway: High Speed II, The (P-B Prototype) | gw_pb.nv |  |  |
 | Getaway: High Speed II, The (P-C Prototype) | gw_pc.nv |  |  |
 | Getaway: High Speed II, The (P-D LED Ghost Fix) | gw_pd.nv |  |  |
+| Ghostbusters | gbust_117h.nv | YES | Buffdriver |
 | Gilligan's Island (D-3 LED Ghost Fix) | gi_d3.nv |  |  |
 | Gilligan's Island (D-4 LED Ghost Fix) | gi_d4.nv |  |  |
 | Gilligan's Island (D-6 LED Ghost Fix) | gi_d6.nv |  |  |
@@ -1134,6 +1136,7 @@ List of available and missing nvrams:
 | Kiss (Prototype v.2) | kissp2.nv |  |  |
 | Kiss (Prototype) | kissp.nv |  |  |
 | Kiss | kiss.nv |  |  |
+| Kiss | kiss15_141h.nv | YES | Buffdriver |
 | Krull | krull.nv | YES | gorgatron |
 | L'Hexagone | hexagone.nv |  |  |
 | La Rana | larana.nv |  |  |
@@ -1518,6 +1521,7 @@ List of available and missing nvrams:
 | Orbitor 1 (Bootleg) | orbitora.nv |  |  |
 | Orbitor 1 (Free Play) | orbitofp.nv |  |  |
 | Orbitor 1 | orbitor1.nv |  |  |
+| Pabst Can Crusher | pabst_101.nv | YES | Buffdriver |
 | Panthera (7-digit conversion) | panther7.nv | YES | gorgatron |
 | Panthera | panthera.nv |  |  |
 | Papillon | papillon.nv |  |  |
@@ -2585,6 +2589,7 @@ List of available and missing nvrams:
 | White Water (P-8 Prototype, Sound P-1) | ww_p1.nv |  |  |
 | White Water (P-9 Prototype LED Ghost Fix) | ww_p9.nv |  |  |
 | White Water (P-9 Prototype, Sound P-1 LED Ghost Fix) | ww_p2.nv |  |  |
+| Whoa Nellie | wnbjm_155.nv | YES | Buffdriver |
 | Wild Texas | wldtexas.nv |  |  |
 | Wildfyre (Free Play) | wildfyfp.nv |  |  |
 | Wildfyre | wildfyre.nv | YES | gorgatron |
